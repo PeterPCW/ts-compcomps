@@ -1,6 +1,14 @@
 # TS-Compcomps
 
-A generic factory library for creating type-safe compound components in React. Provides compile-time type safety for RadioGroup, Tabs, SegmentedControl, Stepper, Accordion, CheckboxGroup, and Select components.
+<div align="center">
+
+**A generic factory library for creating type-safe compound components in React. Provides compile-time type safety for RadioGroup, Tabs, SegmentedControl, Stepper, Accordion, CheckboxGroup, and Select components.**
+
+[![NPM Package](https://img.shields.io/npm/v/ts-compcomps.svg)](https://www.npmjs.com/package/ts-compcomps)
+[![NPM Downloads](https://img.shields.io/npm/dw/ts-compcomps)](https://www.npmjs.com/package/ts-compcomps)
+[![License](https://img.shields.io/npm/l/ts-compcomps.svg)](LICENSE)
+
+</div>
 
 ## Features
 
